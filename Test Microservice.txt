@@ -1,0 +1,26 @@
+Test Microservice 
+ Login
+{
+    "username": "Thuyha",
+    "password": "Thuy2003@"
+} ADMIN
+{
+    "username": "linh_nguyen",
+    "password": "Password123!"
+} MANAGER
+{
+    "username": "hoang_viet",
+    "password": "viet_hoang_pass"
+} USER
+Register
+{
+    "username": "HaMinhThong",
+    "password": "Thong2006@"
+    "email": "Thong2006@example.com"
+}
+ADD 
+{
+  "username": "HavanDuc",
+  "email": "HavanDucexample.com",
+  "password": "HavanDuc123"
+}

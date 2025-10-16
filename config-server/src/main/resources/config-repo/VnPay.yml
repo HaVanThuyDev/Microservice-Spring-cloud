@@ -1,0 +1,20 @@
+server:
+  port: 7000
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    hostname: localhost
+
+vnp:
+  vnpUrl: https://sandbox.vnpayment.vn/paymentv2/vpcpay.html
+  returnUrl: http://localhost:8080/vnpay/return
+  ipnUrl: http://localhost:8080/vnpay/ipn
+  tmnCode: WYCHZ00I
+  hashSecret: QRIASNWZJC3WOPRSVTCOUSPV59FXF89I
+  version: 2.1.0
+  command: pay
+  currCode: VND

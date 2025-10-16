@@ -1,0 +1,27 @@
+server:
+  port: 3000
+spring:
+  application:
+    name: catalog-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/Catalog_Microservice?useSSL=false&serverTimezone=UTC
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 11032003
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+jwt:
+  issuer: demo-security
+  secret: super-secret-demo-change-me-please-256bits
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"

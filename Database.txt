@@ -1,0 +1,82 @@
+{
+
+    "username": "linh_nguyen",
+    "password": "Password123!",
+    "email": "linh.nguyen@example.com"
+}
+{
+    "username": "tran_an",
+    "password": "AnTran@2025",
+    "email": "an.tran.dev@example.com"
+}
+{
+    "username": "minh_le_99",
+    "password": "LeVanMinh#99",
+    "email": "minh.le.1999@example.com"
+}
+{
+    "username": "phuong_mai",
+    "password": "MaiPhuongSecure",
+    "email": "mai.phuong.info@example.com" ADMIN
+}
+{
+    "username": "hoang_viet",
+    "password": "viet_hoang_pass",
+    "email": "viet.hoang.contact@example.com"
+}
+[
+  {
+    "username": "hoang_viet",
+    "password": "viet_hoang_pass",
+    "email": "viet.hoang.contact@example.com"
+  },
+  {
+    "username": "minh_tuan",
+    "password": "tuan_minh_pass_123",
+    "email": "minh.tuan.dev@example.com"
+  },
+  {
+    "username": "thanh_hang",
+    "password": "hang_thanh_secret",
+    "email": "thanh.hang.hr@example.com"
+  },
+  {
+    "username": "duc_anh",
+    "password": "anh_duc_password",
+    "email": "anh.duc.main@example.com"
+  },
+  {
+    "username": "lan_phuong",
+    "password": "phuong_lan_secure",
+    "email": "lan.phuong.work@example.com"
+  },
+  {
+    "username": "van_hai",
+    "password": "hai_van_pass_2025",
+    "email": "van.hai.test@example.com"
+  },
+  {
+    "username": "ngoc_bich",
+    "password": "bich_ngoc_login",
+    "email": "bich.ngoc.user@example.com"
+  },
+  {
+    "username": "trung_kien",
+    "password": "kien_trung_pass",
+    "email": "trung.kien.acc@example.com"
+  },
+  {
+    "username": "thu_thao",
+    "password": "thao_thu_456",
+    "email": "thu.thao.contact@example.com"
+  },
+  {
+    "username": "xuan_truong",
+    "password": "truong_xuan_pass",
+    "email": "xuan.truong.dev@example.com"
+  },
+ 	
+]
+=========================================================================
+
+   https://www.jwt.io/ check token 
