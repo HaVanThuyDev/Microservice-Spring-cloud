@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("/api/Department")
+@RequestMapping("locahost :8080/EMPLOYEE_LIST")
 
 public class DepartmentController {
     private final DepartmentService departmentService;
